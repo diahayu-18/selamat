@@ -43,13 +43,8 @@ function showPage(number) {
         behavior: "smooth"
     });
 
-    if (currentPage === 1) {
-        createConfetti(20);
-    }
-
-    if (currentPage === 9) {
-        createConfetti(100);
-    }
+// CONFETTI DI SETIAP HALAMAN
+createConfetti(50);
 }
 
 function nextPage() {
@@ -266,4 +261,21 @@ document.addEventListener("keydown", function(event) {
 
 // HALAMAN PERTAMA SAAT WEBSITE DIBUKA
 
-showPage(1);
+// BACKSOUND OTOMATIS
+const bgMusic = document.getElementById("bgMusic");
+
+if (bgMusic) {
+    bgMusic.volume = 0.3;
+
+    // Mencoba memutar musik saat halaman dibuka
+    bgMusic.play().catch(() => {
+        console.log("Autoplay diblokir browser.");
+
+        // Mencoba memutar musik setelah interaksi pertama
+        document.addEventListener("click", function startMusic() {
+            bgMusic.play().catch(error => {
+                console.log("Musik gagal diputar:", error);
+            });
+        }, { once: true });
+    });
+}
