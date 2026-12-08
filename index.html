@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Dontol!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-decor">
+        <span class="star s1">✦</span>
+        <span class="star s2">✧</span>
+        <span class="star s3">✦</span>
+        <span class="star s4">✧</span>
+        <span class="cloud cloud1"></span>
+        <span class="cloud cloud2"></span>
+    </div>
+
+    <main class="website">
+
+        <div class="top-info">
+            <span class="logo">♡ BIRTHDAY LETTER</span>
+            <span class="page-counter" id="pageCounter">01 / 08</span>
+        </div>
+
+        <!-- HALAMAN 1 -->
+        <section class="page active" id="page1">
+            <div class="illustration">
+                <div class="birthday-balloon balloon-left">♡</div>
+                <div class="birthday-balloon balloon-right">★</div>
+
+                <div class="cake">
+                    <div class="candle" id="mainCandle"></div>
+                    <div class="cake-top"></div>
+                    <div class="cake-body">
+                        <span>HBD</span>
+                    </div>
+                    <div class="cake-bottom"></div>
+                </div>
+            </div>
+
+            <p class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+            <h1>HAPPY<br><span>BIRTHDAY!</span></h1>
+            <h2 class="name">DONTOLL ♡</h2>
+
+            <p class="description">
+                Selamat datang di hari ketika dunia harus
+                merayakan kelahiran manusia paling yapping:
+                <b>DONTOLL!</b>
+            </p>
+
+            <button class="primary-btn" onclick="nextPage()">
+                Open Your Surprise →
+            </button>
+
+            <p class="small-text">Warning: may contain nonsense.</p>
+        </section>
+
+        <!-- HALAMAN 2 -->
+        <section class="page" id="page2">
+            <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+            <h1>HEY, <span>DONTOLL!</span></h1>
+
+            <p class="description">
+                Sebelum melanjutkan perjalanan ini,
+                ada sesuatu yang harus kamu buka.
+            </p>
+
+            <div class="envelope-area">
+                <div class="envelope" id="envelope"
+                     onclick="openEnvelope()">
+                    <div class="envelope-back"></div>
+                    <div class="letter">
+                        <span>Dear Dontol ♡</span>
+                        <small>Open me!</small>
+                    </div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-front"></div>
+                    <div class="heart">♥</div>
+                </div>
+            </div>
+
+            <p id="envelopeMessage" class="hidden-message">
+                HAPPY BIRTHDAY! Kamu berhasil membuka surat rahasia.
+                Silakan lanjut, agen dontoll.
+            </p>
+
+            <button class="primary-btn" onclick="nextPage()">
+                Continue →
+            </button>
+        </section>
+
+        <!-- HALAMAN 3 -->
+        <section class="page" id="page3">
+            <p class="eyebrow">OFFICIAL BIRTHDAY DOCUMENT</p>
+            <h1>DEAR <span>DONTOLL!</span></h1>
+
+            <div class="letter-card">
+                <div class="letter-decoration">♡</div>
+                <h2>Untuk Dontoll tercintahh,</h2>
+
+                <p>
+                   happy birthday yaa deniss
+                   anjayy nambah setahun aja... 
+                   meskipun sek kya are 15 tahun, wkwkwkwk
+                   tapi tetep jadi denis yang kaya biasa 
+                   yang di kenal semua orang yaawww
+                </p>
+
+                <p>
+                   semoga denis semakin bahagia setiap harinya,
+                   panjang umurnya, sehat selalu, diberi kesehatan,
+                   diberi rezeki yang berlimpah ntah itu rezeki uang 
+                   atau rezeki kebahagiaan. 
+                </p>
+
+                <p>
+                    Makasi yaa wes jadi temen ku yang baik,
+                    yang mewarnai hidupku, yang mau ngajak aku
+                    ngomong yang mau mengutarakan isi hatimu ke
+                    akuu.
+                </p>
+
+                <p>
+                   Menurutku kamu itu bukan cuma sahabat, tapi
+                   juga saudara yang tak sedarah. tetep 
+                   jadi denis yang selalu dikenal semua orang yaaa.
+                </p>
+
+                <div class="signature">
+                    From your most beautiful bestyy ♡
+                </div>
+            </div>
+
+            <button class="primary-btn" onclick="nextPage()">
+                Next Page →
+            </button>
+        </section>
+
+        <!-- HALAMAN 4 -->
+        
+<!-- HALAMAN 4 -->
+<section class="page" id="page4">
+
+    <p class="eyebrow">A COLLECTION OF CHAOS</p>
+    <h1>OUR <span>MEMORIES</span></h1>
+
+    <p class="description">
+        Empat foto dan dua video sebagai bukti
+        bahwa hidup kita penuh kejadian random.
+    </p>
+
+    <!-- DUA FOTO ATAS -->
+    <div class="memory-photos">
+
+        <div class="memory-photo rotate-left">
+            <img src="our ft.jpeg" alt="Memory 1">
+            <p>Memory No. 01 ♡</p>
+        </div>
+
+        <div class="memory-photo rotate-right">
+            <img src="our ft 2.jpeg" alt="Memory 2">
+            <p>Memory No. 02 ★</p>
+        </div>
+
+    </div>
+
+    <!-- VIDEO PERTAMA -->
+    <div class="memory-video">
+        <p class="video-label">VIDEO MEMORY 01</p>
+
+        <video controls playsinline preload="metadata">
+            <source src="random.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+        </video>
+
+        <p class="video-caption">
+            Evidence of ur randomness.
+        </p>
+    </div>
+
+    <!-- VIDEO KEDUA -->
+    <div class="memory-video">
+        <p class="video-label">VIDEO MEMORY 02</p>
+
+        <video controls playsinline preload="metadata">
+            <source src="random 2.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+        </video>
+
+        <p class="video-caption">
+            Another unforgettable chaos.
+        </p>
+    </div>
+
+    <!-- DUA FOTO BAWAH -->
+    <div class="memory-photos">
+
+        <div class="memory-photo rotate-right">
+            <img src="our ft 3.jpeg" alt="Memory 3">
+            <p>Memory No. 03 ✿</p>
+        </div>
+
+        <div class="memory-photo rotate-left">
+            <img src="our ft 4.jpeg" alt="Memory 4">
+            <p>Memory No. 04 ♡</p>
+        </div>
+
+    </div>
+
+    <p class="small-text">
+        lek ono vidio aib, itu bukti bahwa aku sahabat tercantiqq HAHAHA
+        (ketawa vilain)
+    </p>
+
+    <button class="primary-btn" onclick="nextPage()">
+        More Surprise →
+    </button>
+
+</section>
+
+
+        <!-- HALAMAN 5 -->
+        <section class="page" id="page5">
+            <p class="eyebrow">A LIST OF GOOD THINGS</p>
+            <h1>MY LITTLE <span>WISHES</span></h1>
+
+            <div class="wish-list">
+                <div class="wish-item">
+                    <span>01</span>
+                    <p>Semoga semua cita-citamu tercapai.</p>
+                    <b>♡</b>
+                </div>
+
+                <div class="wish-item">
+                    <span>02</span>
+                    <p>Semoga tugas kita selesai sebelum deadline.</p>
+                    <b>♡</b>
+                </div>
+
+                <div class="wish-item">
+                    <span>03</span>
+                    <p>Semoga bisa makan banyak dan ngga pilih' makanan yahh.</p>
+                    <b>♡</b>
+                </div>
+
+                <div class="wish-item">
+                    <span>04</span>
+                    <p>Semoga bagahia selalu meskipun ada hari yang bukan harimu.</p>
+                    <b>♡</b>
+                </div>
+
+                <div class="wish-item">
+                    <span>05</span>
+                    <p>Semoga dompet mu aman dan janlup traktirannya, wkwkwk.</p>
+                    <b>♡</b>
+                </div>
+            </div>
+
+            <div class="wish-footer">
+                5 wishes unlocked. Unlimited happiness requested!
+            </div>
+
+            <button class="primary-btn" onclick="nextPage()">
+                Next →
+            </button>
+        </section>
+
+        <!-- HALAMAN 6 -->
+        <section class="page" id="page6">
+            <p class="eyebrow">THE MOST IMPORTANT MOMENT</p>
+            <h1>MAKE A <span>WISH!</span></h1>
+
+            <p class="description">
+                Berdoa dulu bessstttt, trs tiup
+                lilinnya (ga disebul lohh yooo)
+            </p>
+
+            <div class="big-cake">
+                <div class="flame" id="flame">✦</div>
+                <div class="cake-candle"></div>
+                <div class="cake-layer top-layer"></div>
+                <div class="cake-layer middle-layer"></div>
+                <div class="cake-layer bottom-layer"></div>
+                <div class="cake-plate"></div>
+            </div>
+
+            <p id="wishMessage" class="wish-message">
+                APII APII APIII 😱
+            </p>
+
+            <button class="primary-btn" id="blowButton"
+                    onclick="blowCandle()">
+                Blow the Candle!
+            </button>
+        </section>
+
+        <!-- HALAMAN 7 -->
+        <section class="page" id="page7">
+            <p class="eyebrow">SECRET GIFT UNLOCKED</p>
+            <h1>ONE MORE <span>SURPRISE!</span></h1>
+
+            <p class="description">
+                Ada sesuatu yang belum kamu buka.
+                Jangan pura-pura tidak penasaran.
+            </p>
+
+            <div class="gift-area" onclick="openGift()">
+                <div class="gift" id="gift">
+                    <div class="gift-lid">
+                        <div class="gift-bow"></div>
+                    </div>
+                    <div class="gift-box">
+                        <div class="gift-ribbon"></div>
+                    </div>
+                </div>
+            </div>
+
+            <p id="giftMessage" class="hidden-message">
+                SELAMAT! Kamu mendapatkan hadiah berupa...
+                <br><br>
+                <b>DOA TERBAIK DAN TRAKTIRAN YANG MASIH DITUNGGU.</b>
+                <br>
+                Hadiahnya memang sederhana, tapi nagihnya serius.
+            </p>
+
+            <button class="primary-btn" onclick="nextPage()">
+                Final Page →
+            </button>
+        </section>
+        
+        
+<!-- HALAMAN FOTO RANDOM -->
+<section class="page" id="pageRandom">
+
+    <p class="eyebrow">THE MOST RANDOM COLLECTION</p>
+    <h1>DENIS <span>CORE!</span></h1>
+
+    <p class="description">
+        Dokumentasi manusia yang satu ini.
+        Tidak semua foto punya alasan untuk ada.
+        Beberapa bahkan mempertanyakan kewarasan kita.
+    </p>
+
+    <div class="random-gallery">
+
+        <div class="random-card tilt-left">
+            <img src="random/random 1.jpeg" alt="Foto random Denis 1">
+            <p>"lapose delok delok"</p>
+        </div>
+
+        <div class="random-card tilt-right">
+            <img src="random/random 2.jpeg" alt="Foto random Denis 2">
+            <p>keren bgt gua anjayy</p>
+        </div>
+
+        <div class="random-card tilt-left">
+            <img src="random/random 3.jpeg" alt="Foto random Denis 3">
+            <p>yang bro rasakan...</p>
+        </div>
+
+        <div class="random-card tilt-right">
+            <img src="random/random 4.jpeg" alt="Foto random Denis 4">
+            <p>POV: menangisi laki laki bingung</p>
+        </div>
+
+        <div class="random-card tilt-right">
+            <img src="random/random 5.jpeg" alt="Foto random Denis 5">
+            <p>"hah apaan jirr, ini ngapain"</p>
+        </div>
+
+        <div class="random-card tilt-left">
+            <img src="random/random 6.jpeg" alt="Foto random Denis 6">
+            <p>eeaaa eeeaaaaa eeeaaaaaaa</p>
+        </div>
+
+        <div class="random-card tilt-right">
+            <img src="random/random 7.jpeg" alt="Foto random Denis 7">
+            <p>cakep bgt gua</p>
+        </div>
+
+        <div class="random-card tilt-left">
+            <img src="random/random 8.jpeg" alt="Foto random Denis 8">
+            <p>tersenyum tapi terluka</p>
+        </div>
+
+    </div>
+
+    <p class="small-text">
+        Semua foto ini dikumpulkan tanpa persetujuan dari akal sehat.
+        WKWKWKWK
+    </p>
+
+    <button class="primary-btn" onclick="nextPage()">
+        Continue The Chaos →
+    </button>
+
+</section>
+
+
+        <!-- HALAMAN 8 -->
+        <section class="page" id="page8">
+            <div class="final-stars">✦ ✧ ★ ✧ ✦</div>
+
+            <p class="eyebrow">END OF THIS LITTLE LETTER</p>
+            <h1>HAPPY<br><span>BIRTHDAY, DENIS!</span></h1>
+
+            <div class="final-card">
+                <div class="big-heart">♡</div>
+                <h2>Stay Weird, Dontoll!</h2>
+
+                <p>
+                    Sekali lagi, selamat ulang tahun!
+                    Semoga hari-harimu selalu dipenuhi
+                    kebahagiaan, tawa, dan hal-hal baik.
+                </p>
+
+                <p>
+                    Terima kasih sudah menjadi bagian
+                    dari cerita dan kenangan ini.
+                </p>
+
+                <h3>YOU ARE OFFICIALLY OLDER!</h3>
+                <p class="small-text">
+                    But don't worry, maturity is still optional.
+                </p>
+            </div>
+
+            <button class="primary-btn" onclick="restartWebsite()">
+                ↻ Replay This Surprise
+            </button>
+
+            <p class="footer-text">Made with ♡ just for DONTOL</p>
+        </section>
+
+        <!-- NAVIGASI -->
+        <div class="navigation">
+            <button class="nav-btn" id="prevBtn"
+                    onclick="prevPage()">← Back</button>
+
+            <div class="progress-dots" id="progressDots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+            <button class="nav-btn" id="nextBtn"
+                    onclick="nextPage()">Next →</button>
+        </div>
+
+    </main>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
